@@ -53,12 +53,12 @@ Possible values: true, false<br/>
 Default if unset: false
 
 If set to true this field / column will be editable in **all** rows
-<blockquote>
+
 #### type
 #### label
 #### _select_elements_
 #### _select_free_edit_
-
+</blockquote>
 ### condition
 ### elements_per_page
 ### delete_permitted
