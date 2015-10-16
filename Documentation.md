@@ -55,9 +55,13 @@ Default if unset: false
 If set to true this field / column will be editable in **all** rows
 
 #### type
+bla
 #### label
+bla
 #### _select_elements_
+bla
 #### _select_free_edit_
+bla
 </blockquote>
 ### condition
 ### elements_per_page
