@@ -1,10 +1,10 @@
 # Documentation
 
 ## configuration properties
-* __connector__
-* db
-* primary_key_fields
-* fields
+* connector
+* __db__
+* __primary_key_fields__
+* __fields__
  * editable
  * type
  * label
@@ -24,3 +24,5 @@
  * updateSuccess
  * insertSuccess
  * deleteSuccess
+
+__bold__ properties are required
