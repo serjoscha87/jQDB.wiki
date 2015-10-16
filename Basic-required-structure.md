@@ -99,7 +99,8 @@ $(document).ready(function() {
 });
 ```
 
-<h1>Server-Side php configuration ("config.class.inc.php" within jQDB dir)</h1>
+<h1>Server-Side php configuration</h1>
+<h3>("config.class.inc.php" within jQDB dir)</h3>
 The usage should be self-explaining: the first three methods must return your DB-connection credentials
 ```php
 <?php
