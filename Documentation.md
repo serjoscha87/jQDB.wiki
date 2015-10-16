@@ -107,7 +107,7 @@ use a js object to list the desired fields. See demo if you don't know how to
 
 > **Possible values:** true, false<br/>
 > **Default if unset:** crash 
-> ToDo make false on default
+> ToDo make false on default<br/>
 > So currently this fields cannot be omitted
 
 ***
