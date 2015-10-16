@@ -58,28 +58,29 @@ use a js object to list the desired fields. See demo if you don't know how to
 > **Default if unset:** false
 
 > If set to true this field / column will be editable in **all** rows
-##### type
-Sub-config property of [__fields__](#fields)
 
-The type definition determines what cell editor jQDB shall be using for this field's data.<br/>
-If you want everything to be plain input fields use 'string' or omit the type configuration
+> ##### type
+> Sub-config property of [__fields__](#fields)
 
-**Possible values:**
-* string _(a plain input that **could** be used for every datatype)_
-* int _(input for numbers only)_
-* bool _(checkbox input for yes/no ; true / false ; 1/0)_
-* select _(a dropdown box with predefined options to choose from)_
+> The type definition determines what cell editor jQDB shall be using for this field's data.<br/>
+> If you want everything to be plain input fields use 'string' or omit the type configuration
 
-**Default if unset:** string 
+> **Possible values:**
+> * string _(a plain input that **could** be used for every datatype)_
+> * int _(input for numbers only)_
+> * bool _(checkbox input for yes/no ; true / false ; 1/0)_
+> * select _(a dropdown box with predefined options to choose from)_
 
-##### label
-bla
+> **Default if unset:** string 
 
-##### _select_elements_
-bla
+> ##### label
+> bla
 
-##### _select_free_edit_
-bla
+> ##### _select_elements_
+> bla
+
+> ##### _select_free_edit_
+> bla
 
 ***
 
