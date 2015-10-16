@@ -1,7 +1,9 @@
 # Documentation
 
 ## configuration properties
-* connector
+__bold__ properties are required
+
+* [connector](#connector)
 * __db__
 * __primary_key_fields__
 * __fields__
@@ -25,4 +27,5 @@
  * insertSuccess
  * deleteSuccess
 
-__bold__ properties are required
+## property detail
+### connector
