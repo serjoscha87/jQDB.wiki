@@ -78,12 +78,16 @@ use a js object to list the desired fields. See demo if you don't know how to
 ***
 
 > #### label
+> Sub-config property of [__fields__](#fields)
+
 > What shall be displayed in the jQDB table header above the column which belongs to the currently configured field. 
 > Omitting this will cause jQDB to print the field-name as label
 
 ***
 
 > #### _select_elements_
+> Sub-config property of [__fields__](#fields)
+
 > **required if type := select**
 
 > **Expects:** js array of values that shall be displayed in the dropdown box<br/>
@@ -97,11 +101,19 @@ use a js object to list the desired fields. See demo if you don't know how to
 ***
 
 > #### _select_free_edit_
-> bla
+> Sub-config property of [__fields__](#fields)
+
+> **CURRENTLY required if type := select**
+
+> **Possible values:** true, false<br/>
+> **Default if unset:** crash 
+> ToDo make false on default
+> So currently this fields cannot be omitted
 
 ***
 
 ### condition
+<h1>UNDER CONSTRUCTION</h1>
 ### elements_per_page
 ### delete_permitted
 ### create_permitted
