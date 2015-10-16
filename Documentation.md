@@ -1,7 +1,7 @@
 # Documentation
 
 ## configuration properties
-* connector
+* __connector__
 * db
 * primary_key_fields
 * fields
