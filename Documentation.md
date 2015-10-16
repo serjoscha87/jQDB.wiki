@@ -106,7 +106,7 @@ use a js object to list the desired fields. See demo if you don't know how to
 > **CURRENTLY required if type := select**
 
 > **Possible values:** true, false<br/>
-> **Default if unset:** crash 
+> **Default if unset:** crash<br/>
 > ToDo make false on default<br/>
 > So currently this fields cannot be omitted
 
