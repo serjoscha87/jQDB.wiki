@@ -53,7 +53,7 @@ Possible values: true, false<br/>
 Default if unset: false
 
 If set to true this field / column will be editable in **all** rows
-
+</blockquote>
 #### type
 bla
 #### label
@@ -62,7 +62,7 @@ bla
 bla
 #### _select_free_edit_
 bla
-</blockquote>
+
 ### condition
 ### elements_per_page
 ### delete_permitted
