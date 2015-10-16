@@ -78,10 +78,21 @@ use a js object to list the desired fields. See demo if you don't know how to
 ***
 
 > #### label
-> bla
+> What shall be displayed in the jQDB table header above the column which belongs to the currently configured field. 
+> Omitting this will cause jQDB to print the field-name as label
+
+***
 
 > #### _select_elements_
-> bla
+> **required if type := select**
+
+> **Expects:** js array of values that shall be displayed in the dropdown box<br/>
+> **If unset:** jQDB will not work
+
+example
+```javascript
+ select_elements : ['a','b','c']
+```
 
 > #### _select_free_edit_
 > bla
