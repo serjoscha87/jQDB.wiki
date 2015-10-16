@@ -59,6 +59,8 @@ use a js object to list the desired fields. See demo if you don't know how to
 
 > If set to true this field / column will be editable in **all** rows
 
+***
+
 > #### type
 > Sub-config property of [__fields__](#fields)
 
