@@ -12,7 +12,17 @@
 <!-- more html -->
 ```
 
-<h2>script.js (sample!)</h2>
+<h2>document body</h2>
+**Note:** Always use a table as base dom-element! jQDB relies on this
+```html
+<!-- ... -->
+<body>
+   <table class="jQDB"></table>
+</body>
+<!-- more html -->
+```
+
+<h1>script.js (sample!)</h1>
 This sample configuration lists nearly all possible config values
 ```javascript
 $(document).ready(function() {
@@ -88,7 +98,7 @@ $(document).ready(function() {
 });
 ```
 
-<h2>Server-Side php configuration ("config.class.inc.php" within jQDB dir)</h2>
+<h1>Server-Side php configuration ("config.class.inc.php" within jQDB dir)</h1>
 The usage should be self-explaining: the first three methods must return your DB-connection credentials
 ```php
 <?php
