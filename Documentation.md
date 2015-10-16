@@ -69,11 +69,15 @@ If you want everything to be plain input fields use 'string' or omit the type co
 * int _(input for numbers only)_
 * bool _(checkbox input for yes/no ; true / false ; 1/0)_
 * select _(a dropdown box with predefined options to choose from)_
+
 **Default if unset:** string 
+
 ##### label
 bla
+
 ##### _select_elements_
 bla
+
 ##### _select_free_edit_
 bla
 
