@@ -45,17 +45,19 @@ One single column name or js array with column names for a combined key which is
 The fields that shall be displayed and how they are displayed by jQDB.
 use a js object to list the desired fields. See demo if you don't know how to
 
- #### editable
- Sub-config property of [__fields__](#fields)
+<blockquote>
+#### editable
+Sub-config property of [__fields__](#fields)
 
- Possible values: true, false<br/>
- Default if unset: false
+Possible values: true, false<br/>
+Default if unset: false
 
- If set to true this field / column will be editable in **all** rows
+If set to true this field / column will be editable in **all** rows
 #### type
 #### label
 #### _select_elements_
 #### _select_free_edit_
+</blockquote>
 ### condition
 ### elements_per_page
 ### delete_permitted
