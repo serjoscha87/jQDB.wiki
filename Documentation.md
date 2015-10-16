@@ -34,26 +34,30 @@ Concrete connectors are defined in php on the server-side. Currently there is on
 public function getIdentifier()
 ```
 which's returned value must be use in the 'connector' js-config property
- 
+
+***
+
 ### __db__
 The database jQDB shall be displaying inline. Note that this table can be clearly restricted when using "useSecureMode" in the config.class.inc.php 
 
+***
+
 ### __primary_key_fields__
 One single column name or js array with column names for a combined key which is used to clearly determine a primary key for each tuple which is used for updating and deletion
+
+***
 
 ### __fields__
 The fields that shall be displayed and how they are displayed by jQDB.
 use a js object to list the desired fields. See demo if you don't know how to
 
-<blockquote>
-##### editable
+#### editable
 Sub-config property of [__fields__](#fields)
 
 Possible values: true, false<br/>
 Default if unset: false
 
 If set to true this field / column will be editable in **all** rows
-</blockquote>
 #### type
 bla
 #### label
