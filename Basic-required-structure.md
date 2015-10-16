@@ -13,6 +13,7 @@
 ```
 
 <h2>script.js (sample!)</h2>
+This sample configuration lists nearly all possible config values
 ```javascript
 $(document).ready(function() {
 
@@ -85,4 +86,56 @@ $(document).ready(function() {
    });
 
 });
+```
+
+<h2>Server-Side php configuration ("config.class.inc.php" within jQDB dir)</h2>
+The usage should be self-explaining: the first three methods must return your DB-connection credentials
+```php
+<?php
+
+namespace jQDB;
+
+class Config implements iConfig {
+   
+   public static function getHost() {
+      return "localhost";
+   }
+   
+   public static function getPassword() {
+      return "pass";
+   }
+   
+   public static function getUsername() {
+      return "user";
+   }
+   
+   public static function useSecureMode() {
+//      return true;
+      return false;
+   }
+   
+   /*
+    * ONLY NEEDED WHEN useSecureMode RETURNS TRUE (and so secure mode is enabled)
+    */
+   public static function getValidTables() {
+      return array(
+          'test_1' => array(
+              // valid fields (all that are used for any query must be defined, otherwise secure mode blocks using a used field)
+              'id',
+              'foo',
+              'bar',
+              'some_bool'
+              ),
+          );
+   }
+   
+   /*
+    * useSecureMode => TRUE only
+    */
+   public static function getValidDBs() {
+      return array('test');
+   }
+   
+}
+
 ```
