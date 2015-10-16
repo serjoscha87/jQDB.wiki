@@ -89,10 +89,12 @@ use a js object to list the desired fields. See demo if you don't know how to
 > **Expects:** js array of values that shall be displayed in the dropdown box<br/>
 > **If unset:** jQDB will not work
 
-example
-```javascript
- select_elements : ['a','b','c']
-```
+> example
+> ```javascript
+>  select_elements : ['a','b','c']
+> ```
+
+***
 
 > #### _select_free_edit_
 > bla
