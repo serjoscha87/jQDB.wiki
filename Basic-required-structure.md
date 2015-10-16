@@ -21,6 +21,7 @@
 </body>
 <!-- more html -->
 ```
+That's all for the DOM!
 
 <h1>script.js (sample!)</h1>
 This sample configuration lists nearly all possible config values
