@@ -54,12 +54,22 @@ use a js object to list the desired fields. See demo if you don't know how to
 ##### editable
 Sub-config property of [__fields__](#fields)
 
-Possible values: true, false<br/>
-Default if unset: false
+**Possible values:** true, false<br/>
+**Default if unset:** false
 
 If set to true this field / column will be editable in **all** rows
 ##### type
-bla
+Sub-config property of [__fields__](#fields)
+
+The type definition determines what cell editor jQDB shall be using for this field's data.<br/>
+If you want everything to be plain input fields use 'string' or omit the type configuration
+
+**Possible values:**
+* string _(a plain input that **could** be used for every datatype)_
+* int _(input for numbers only)_
+* bool _(checkbox input for yes/no ; true / false ; 1/0)_
+* select _(a dropdown box with predefined options to choose from)_
+**Default if unset:** string 
 ##### label
 bla
 ##### _select_elements_
