@@ -51,7 +51,7 @@ One single column name or js array with column names for a combined key which is
 The fields that shall be displayed and how they are displayed by jQDB.
 use a js object to list the desired fields. See demo if you don't know how to
 
-##### editable
+> ##### editable
 > Sub-config property of [__fields__](#fields)
 
 > **Possible values:** true, false<br/>
