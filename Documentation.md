@@ -188,13 +188,16 @@ Use **%num** as placeholder for the number. This will compile to the current ite
 ### prompt_before_delete
 Determines if rows will be deleted without any prompting. This is a small security feature which prevents rows from accidental deletion
 
-**Possible values:** false | string | <UNSET/property completely omitted>
-**Note:** Do not use true
+**Possible values:** false | string | [UNSET/property completely omitted]<br/>
+**Note:** Do not use true<br/>
 **Default:** 'Are you sure?'
 
 ***
 
 ### callbacks
+
+All callbacks are optional
+
 Available:
 ```javascript
          dataLoaded : function(){},
