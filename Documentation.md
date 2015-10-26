@@ -172,7 +172,8 @@ Changing this may be useful when jQDB is included from within foreign scripts / 
 ### row_delete_markup
 A text or HTML String that shall be displayed as delete button caption for rows if delete_permitted is true
 
-**Default:** '&otimes;'
+**Default:** ```'&otimes;'```<br/>
+**Result:** &otimes;
 
 ***
 
