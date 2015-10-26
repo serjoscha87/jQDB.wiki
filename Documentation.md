@@ -21,11 +21,11 @@ __bold__ properties are required
 > * [row_delete_markup](#row_delete_markup)
 > * [paging_entry_markup](#paging_entry_markup)
 > * [prompt_before_delete](#prompt_before_delete)
-> * [_callbacks_](#callbacks)
->  * [_dataLoaded_](#dataLoaded)
->  * [_updateSuccess_](#updateSuccess)
->  * [_insertSuccess_](#insertSuccess)
->  * [_deleteSuccess_](#deleteSuccess)
+> * [callbacks](#callbacks)
+>  * [dataLoaded](#dataLoaded)
+>  * [updateSuccess](#updateSuccess)
+>  * [insertSuccess](#insertSuccess)
+>  * [deleteSuccess](#deleteSuccess)
 
 ## property detail
 ### connector
@@ -194,7 +194,7 @@ Determines if rows will be deleted without any prompting. This is a small securi
 
 ***
 
-### _callbacks_
+### callbacks
 Available:
 ```javascript
          dataLoaded : function(){},
@@ -202,24 +202,24 @@ Available:
          insertSuccess : function(){},
          deleteSuccess : function(){}
 ```
-> #### _dataLoaded_
+> #### dataLoaded
 > Sub-config property of [__callbacks__](#callbacks)
 > A custom function to be called when data has finished loading via ajax
 
 ***
 
-> #### _updateSuccess_
+> #### updateSuccess
 > Sub-config property of [__callbacks__](#callbacks)
 > A custom function to be called when a field has been updated
 
 ***
 
-> #### _insertSuccess_
+> #### insertSuccess
 > Sub-config property of [__callbacks__](#callbacks)
 > A custom function to be called when a fresh new row was inserted
 
 ***
 
-> #### _deleteSuccess_
+> #### deleteSuccess
 > Sub-config property of [__callbacks__](#callbacks)
 > A custom function to be called when a row has been deleted
