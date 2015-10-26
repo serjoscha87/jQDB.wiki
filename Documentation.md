@@ -204,18 +204,22 @@ Available:
 ```
 > #### _dataLoaded_
 > Sub-config property of [__callbacks__](#callbacks)
+> A custom function to be called when data has finished loading via ajax
 
 ***
 
 > #### _updateSuccess_
 > Sub-config property of [__callbacks__](#callbacks)
+> A custom function to be called when a field has been updated
 
 ***
 
 > #### _insertSuccess_
 > Sub-config property of [__callbacks__](#callbacks)
+> A custom function to be called when a fresh new row was inserted
 
 ***
 
 > #### _deleteSuccess_
 > Sub-config property of [__callbacks__](#callbacks)
+> A custom function to be called when a row has been deleted
