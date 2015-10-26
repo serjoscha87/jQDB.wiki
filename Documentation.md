@@ -21,11 +21,11 @@ __bold__ properties are required
 > * [row_delete_markup](#row_delete_markup)
 > * [paging_entry_markup](#paging_entry_markup)
 > * [prompt_before_delete](#prompt_before_delete)
-> * [callbacks](#callbacks)
->  * [dataLoaded](#dataLoaded)
->  * [updateSuccess](#updateSuccess)
->  * [insertSuccess](#insertSuccess)
->  * [deleteSuccess](#deleteSuccess)
+> * [_callbacks_](#callbacks)
+>  * [_dataLoaded_](#dataLoaded)
+>  * [_updateSuccess_](#updateSuccess)
+>  * [_insertSuccess_](#insertSuccess)
+>  * [_deleteSuccess_](#deleteSuccess)
 
 ## property detail
 ### connector
