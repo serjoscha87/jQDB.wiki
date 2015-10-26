@@ -110,20 +110,112 @@ use a js object to list the desired fields. See demo if you don't know how to
 > ToDo make false on default<br/>
 > So currently this fields cannot be omitted
 
+If set to true a dropdown box can be freely edited by rightclicking it
+
 ***
 
 ### condition
-<h1>UNDER CONSTRUCTION</h1>
+The MySQL condition to filter data with
+
+Expecting a multidimensional js array 
+
+Example:
+```javascript
+condition : [
+         ['foo', 'LIKE', '%test%', 'OR'],
+         ['bar', 'LIKE', '%test%']
+         ['id', '=', 66]
+      ]
+```
+This config variable ist **optional**
+
+***
+
 ### elements_per_page
+How many elements shall be displayed per page 
+
+**Default:** 10
+
+***
+
 ### delete_permitted
+Determines if the UI allows rows to be deleted
+
+**Default:** true
+
+***
+
 ### create_permitted
+Determines if the UI allows fresh new rows to be created
+
+**Default:** true
+
+***
+
 ### init_page
+Determines if the page to be shown when jQDB is loaded.
+This can for example be used to start out with a dedicated pages when a $_GET['page'] variable is set
+
+**Default:** 1
+
+***
+
 ### codebase
+Defines where jQDB sources are located.
+In most cases ```./``` should be the right choice.
+Changing this may be useful when jQDB is included from within foreign scripts / abstract path structures
+
+**Default:** './'
+
+***
+
 ### row_delete_markup
+A text or HTML String that shall be displayed as delete button caption for rows if delete_permitted is true
+
+**Default:** '&otimes;'
+
+***
+
 ### paging_entry_markup
+Same as ```row_delete_markup``` for pagination buttons
+
+Use **%num** as placeholder for the number. This will compile to the current iterated page
+
+**Default:** '%num'
+
+***
+
 ### prompt_before_delete
-### callbacks
-#### dataLoaded
-#### updateSuccess
-#### insertSuccess
-#### deleteSuccess
+Determines if rows will be deleted without any prompting. This is a small security feature which prevents rows from accidental deletion
+
+**Possible values:** false | string | <UNSET/property completely omitted>
+**Note:** Do not use true
+**Default:** 'Are you sure?'
+
+***
+
+### _callbacks_
+Available:
+```javascript
+         dataLoaded : function(){},
+         updateSuccess : function(){},
+         insertSuccess : function(){},
+         deleteSuccess : function(){}
+```
+> #### _dataLoaded_
+> Sub-config property of [__callbacks__](#callbacks)
+
+***
+
+> #### _updateSuccess_
+> Sub-config property of [__callbacks__](#callbacks)
+
+***
+
+> #### _insertSuccess_
+> Sub-config property of [__callbacks__](#callbacks)
+
+***
+
+> #### _deleteSuccess_
+> Sub-config property of [__callbacks__](#callbacks)
